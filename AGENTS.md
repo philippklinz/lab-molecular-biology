@@ -14,7 +14,7 @@ Help learners understand and experiment with:
 - Connections to evolution, early life, and possible RNA-world scenarios, without presenting hypotheses as established facts.
 
 ## Current entry points
-- `index.html` — chapter overview.
+- `index.html` / `en.html` — German / English chapter overview.
 - `00_glossar.html` — searchable glossary.
 - `01_dna_rna.html` — Three.js DNA/RNA explorer.
 - `02_replikation.html` — DNA replication.
@@ -27,6 +27,18 @@ Help learners understand and experiment with:
 - `LICENSE` — GNU General Public License version 2.0.
 
 Keep all chapter-to-chapter navigation working when editing files or moving their locations. The current, working files are in the repository root.
+
+### Bilingual overview
+
+- The overview follows the Learning Labs header and the already aligned lab overviews: own double-helix mark, native language menu, appearance toggle, square cards and 44px actions. It uses `overview.css`, `overview.js` and `overview-theme.js`, independently of the chapter styles.
+- Edit `templates/overview.html` and `locales/*.json`, then run `node tools/render-overview.mjs`. Commit the generated `index.html`, `en.html` and favicon. The checked-in pages run directly; this is an optional editorial utility, not a required deployment build.
+- The seven learning chapters and the glossary remain German. English overview links explicitly identify that. Do not change or translate the chapter pages as a side effect of an overview edit.
+- Keep the original eight entry points and working chapter return links. Overview language links preserve the section and explicit theme query parameter, without storage. The legacy chapter theme uses its existing storage independently.
+- The overview kit in `vendor/modern-objectivity-overview/` is pinned to Modern Objectivity `18a78bc5509bf8407600e87c19b5825fbc6cbf63`, `starter/`. Keep its CSS unmodified. Local Liberation Sans, Serif and Mono binaries are unchanged; their CSS registrations are reduced to Latin and Latin Extended. Keep their OFL notices and provenance manifest accurate.
+- Pattern references: Learning Labs `561fa6acb0b1d154a1f6acd54b314dbb7a405107` and Abiogenesis `926d3e97118791d96196dd6465a4809bd68c440e`, all local copies without a cross-repository runtime dependency.
+- Run `node tools/render-overview.mjs --check`; run `node tests/overview-layout.mjs` and `node tests/overview-presentation.mjs` with Playwright 1.56.1 / Chromium. The workflow also creates screenshots with `tests/render-overview-previews.mjs`. These checks cover the overview and links, not scientific validation or the complete external-CDN 3D explorer.
+- Preserve horizontal gutters and resolve overflow at the offending element; do not hide document overflow. The header must remain usable on a single row at 320 px with both languages.
+- The hero is a schematic for protein-coding gene expression. RNA processing and protein folding are omitted; do not imply all RNAs encode proteins. Scientific sources and asset notices are in `THIRD_PARTY_NOTICES.md`.
 
 ## Design language
 Follow the supplied *Apperception Machinery / Modern Objectivity* working design direction:
@@ -82,4 +94,4 @@ The overall Learning Labs coordination Space documents conceptual connections, b
 
 ## Practical Modern Objectivity style kit
 
-The [published practical style kit](https://philippklinz.github.io/modern-objectivity-style/) is the **reference implementation v0.1 draft** for the common UI. The local `modern-objectivity.css` is an exact vendored copy of upstream (blob SHA `c6af71a8688b9001313d19a642e8f308fa463280`, GPL-2.0-only), loaded by every HTML chapter. **Keep this vendor CSS unchanged**; adapt the stage through `lab-theme.css` and semantic `--mo-*` tokens. Preserve domain-specific visualizations, readable dark themes, and educational interactions. Modern Objectivity does not mandate a universal palette or layout. When upgrading, verify all chapter navigation, contrast, focus, responsiveness and scientific behavior.
+The [published practical style kit](https://philippklinz.github.io/modern-objectivity-style/) is the **reference implementation v0.1 draft** for the common UI. The local `modern-objectivity.css` is an exact vendored copy of upstream (blob SHA `c6af71a8688b9001313d19a642e8f308fa463280`, GPL-2.0-only), loaded by the eight chapter pages (the overview uses the separate newer kit described above). **Keep this vendor CSS unchanged**; adapt the stage through `lab-theme.css` and semantic `--mo-*` tokens. Preserve domain-specific visualizations, readable dark themes, and educational interactions. Modern Objectivity does not mandate a universal palette or layout. When upgrading, verify all chapter navigation, contrast, focus, responsiveness and scientific behavior.

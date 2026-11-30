@@ -1,0 +1,62 @@
+name: Responsive layout checks
+
+on:
+  push:
+    paths:
+      - '*.html'
+      - '*.css'
+      - '*.js'
+      - 'assets/**'
+      - 'locales/**'
+      - 'templates/**'
+      - 'tools/**'
+      - 'vendor/modern-objectivity-overview/**'
+      - 'tests/**'
+      - '.github/workflows/layout-check.yml'
+  pull_request:
+    paths:
+      - '*.html'
+      - '*.css'
+      - '*.js'
+      - 'assets/**'
+      - 'locales/**'
+      - 'templates/**'
+      - 'tools/**'
+      - 'vendor/modern-objectivity-overview/**'
+      - 'tests/**'
+      - '.github/workflows/layout-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  layout:
+    name: Headless Chromium / mobile to desktop
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check published overview editions
+        run: node tools/render-overview.mjs --check
+      - name: Install test-only browser tools
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Test overview languages, appearance and keyboard controls
+        run: |
+          node tests/overview-layout.mjs
+          node tests/overview-presentation.mjs
+      - name: Render overview review screenshots
+        if: always()
+        run: node tests/render-overview-previews.mjs
+      - name: Save overview review screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: molecular-biology-overview-review
+          path: test-output/*.png
+          retention-days: 14

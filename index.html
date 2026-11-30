@@ -1,21 +1,157 @@
-<!DOCTYPE html>
+<!doctype html>
+<!-- Edited through templates/overview.html and locales/. Serve this HTML directly; no runtime build. -->
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f7f7"><meta name="description" content="Sieben interaktive Lernstationen und ein Glossar zu DNA, RNA, Replikation, Transkription, Translation, Mutationen und Zellbiologie."><title>DNA &amp; RNA — Learning Lab 03</title><link rel="alternate" hreflang="de" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="icon" href="assets/molecular-biology-favicon.svg" type="image/svg+xml">
+<script src="overview-theme.js"></script>
+<link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+<link rel="stylesheet" href="overview.css">
+<script defer src="overview.js"></script>
+</head>
+<body class="ao-overview"><a class="ao-skip" href="#main">Zum Inhalt springen</a><header class="ao-header" data-theme="dark">
+  <div class="ao-wrap ao-header-inner">
+    <a class="ao-brand" href="index.html" aria-label="DNA und RNA – Übersicht">
+      <svg class="ao-brand-mark" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <path d="M5 12V5h7M32 39h7v-7" opacity=".55"/>
+  <path d="M13 5c0 9 18 9 18 17S13 30 13 39" stroke="#43d1c7" stroke-width="2.5"/>
+  <path d="M31 5c0 9-18 9-18 17s18 8 18 17" stroke-width="2.5"/>
+  <path d="M14 7h16M19 13h6M15 19h14M15 25h14M19 31h6M14 37h16"/>
+</svg>
+      <strong class="ao-brand-name">DNA &amp; RNA</strong>
+    </a>
+    <div class="ao-header-tools">
+      <details class="ao-language-menu">
+        <summary class="mo-btn"><span class="mo-sr-only">Sprache wählen · </span>Deutsch<span class="ao-chevron" aria-hidden="true"></span></summary>
+        <nav class="ao-language-options" aria-label="Sprache wählen"><a lang="de" hreflang="de" href="index.html" aria-current="page">Deutsch</a>
+<a lang="en" hreflang="en" href="en.html">English</a></nav>
+      </details>
+      <button type="button" class="mo-btn ao-theme-toggle" aria-label="Dunkle Darstellung" title="Dunkle Darstellung" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="ao-hero-band" data-theme="dark" aria-labelledby="lab03-title">
+  <div class="ao-wrap ao-hero">
+    <div class="ao-hero-copy">
+      <p class="ao-eye">LAB 03 / MOLEKULARBIOLOGIE</p>
+      <h1 id="lab03-title">Vom Erbgut<br><em>zum Protein.</em></h1>
+      <p class="ao-lead">Wie wird genetische Information kopiert, abgelesen und genutzt? Erkunde DNA und RNA – von ihren Bausteinen bis zu ihren Aufgaben in der Zelle.</p>
+      <p class="ao-hero-intro">Sieben interaktive Lernstationen und ein durchsuchbares Glossar: Moleküle drehen, Basen zuordnen, Sequenzen verändern und die Folgen beobachten.</p>
+      <div class="ao-actions"><a class="ao-action primary" href="#lernstationen">Lernstationen entdecken <span aria-hidden="true">↓</span></a><a class="ao-action" href="01_dna_rna.html" hreflang="de">DNA &amp; RNA erkunden <span aria-hidden="true">→</span></a></div>
+    </div>
+    <figure class="ao-hero-graphic">
+      <div class="ao-figure-label"><span>FIG. 03 / GENEXPRESSION</span><span aria-hidden="true">+</span></div>
+      <svg viewBox="0 0 510 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs><pattern id="molecular-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="currentColor" stroke-opacity=".09"/></pattern></defs>
+        <path d="M0 0H510V340H0Z" fill="url(#molecular-grid)"/>
+        <path d="M20 34V20h14M476 20h14v14M20 306v14h14M476 320h14v-14" stroke="currentColor" opacity=".5"/>
+        <g fill="#dceff0" font-size="19"><text x="38" y="78">DNA</text><text x="38" y="178">mRNA</text><text x="38" y="280">Protein</text></g>
+        <g stroke-width="4">
+          <path d="M178 59c24 0 24 28 48 28s24-28 48-28 24 28 48 28 24-28 48-28 24 28 48 28 24-28 48-28" stroke="#43d1c7"/>
+          <path d="M178 87c24 0 24-28 48-28s24 28 48 28 24-28 48-28 24 28 48 28 24-28 48-28 24 28 48 28" stroke="#dceff0"/>
+        </g>
+        <path d="M178 61v24M190 65v16M214 65v16M226 61v24M238 65v16M262 65v16M274 61v24M286 65v16M310 65v16M322 61v24M334 65v16M358 65v16M370 61v24M382 65v16M406 65v16M418 61v24M430 65v16M454 65v16M466 61v24" stroke="#92b9be" stroke-width="1.5"/>
+        <g stroke="#92b9be" stroke-width="1.5"><path d="M298 104v32m-6-6 6 6 6-6M298 204v30m-6-6 6 6 6-6"/></g>
+        <g fill="#b5d4d7" font-size="11"><text x="317" y="124">TRANSKRIPTION</text><text x="317" y="223">TRANSLATION</text></g>
+        <path d="M178 171q18-20 36 0t36 0 36 0 36 0 36 0 36 0 36 0 36 0" stroke="#43d1c7" stroke-width="4"/>
+        <path d="M190 161v-10M214 171v-15M238 181v-12M262 161v-10M286 171v-15M310 181v-12M334 161v-10M358 171v-15M382 181v-12M406 161v-10M430 171v-15M454 181v-12" stroke="#dceff0" stroke-width="3"/>
+        <path d="M181 278 216 258 251 280 286 260 321 283 356 263 391 281 426 259 461 277" stroke="#92b9be" stroke-width="2"/>
+        <g fill="#16363e" stroke="#7de8dd" stroke-width="2.5"><circle cx="181" cy="278" r="9"/><circle cx="216" cy="258" r="9"/><circle cx="251" cy="280" r="9"/><circle cx="286" cy="260" r="9"/><circle cx="321" cy="283" r="9"/><circle cx="356" cy="263" r="9"/><circle cx="391" cy="281" r="9"/><circle cx="426" cy="259" r="9"/><circle cx="461" cy="277" r="9"/></g>
+      </svg>
+      <figcaption>DNA → mRNA → Protein: ein Schema für proteincodierende Gene.<br>RNA-Verarbeitung und Proteinfaltung sind ausgelassen. Andere RNAs erfüllen eigene Aufgaben.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="ao-section alt" id="lernstationen" aria-labelledby="labs-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">01 / SELBST ERKUNDEN</p><h2 id="labs-title">Wähle deine Frage<span class="ao-period">.</span></h2></div><p>Du kannst alle Kapitel direkt öffnen. Beginne beim Strukturvergleich oder springe zu dem Vorgang, den du genauer verstehen möchtest.</p></div>
+    <div class="ao-catalog-bar"><span>SIEBEN LERNSTATIONEN + GLOSSAR</span><a href="#grundlagen">Struktur, Ablauf und Ort <span aria-hidden="true">↓</span></a></div>
 
-<html lang="de"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>DNA &amp; RNA – Interaktives Lernlabor</title><style>
-:root{color-scheme:dark;--bg:#071119;--panel:#0e1b26;--panel2:#142633;--line:#293d49;--ink:#ebf5f6;--muted:#9db4be;--cyan:#71d4ef;--orange:#ffc078;--mint:#7fdfbe;--purple:#c8a4f4;--red:#f49d99}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;background:var(--bg);color:var(--ink);font:14px/1.55 system-ui,-apple-system,'Segoe UI',sans-serif}button,input,select{font:inherit}button,a,input,select{outline-offset:3px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--mint)}a{color:inherit;text-decoration:none}
-.shell{min-height:100vh;display:grid;grid-template-columns:215px minmax(0,1fr) 288px;grid-template-rows:68px minmax(0,1fr)}.top{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 24px;background:#0b1822;border-bottom:1px solid var(--line)}.brand{display:flex;gap:12px;align-items:center}.mark{display:grid;place-items:center;width:38px;height:38px;border:1px solid #36736e;background:#12312e;color:var(--mint);border-radius:11px;font-size:22px;font-weight:700}.eyebrow{color:var(--mint);font-size:10px;letter-spacing:.17em;font-weight:800;text-transform:uppercase}.brand b{display:block;font-size:16px;letter-spacing:-.03em}.topright{font-size:12px;color:var(--muted);display:flex;gap:14px;align-items:center}.topright a{border:1px solid #39525e;padding:7px 12px;border-radius:8px;color:#e5f4f5}.topright a:hover{background:#213543}
-.nav{background:#0b1822;border-right:1px solid var(--line);padding:24px 12px;overflow-y:auto}.sidehead{padding:0 12px;color:#8da6b3;font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;margin-bottom:14px}.navlist{display:grid;gap:4px}.navlist a{display:flex;align-items:center;gap:11px;border-radius:10px;border:1px solid transparent;padding:11px 10px;color:#a6bdc8;font-size:12px}.navlist a span{font:700 11px ui-monospace,monospace;color:#75a8b8;min-width:20px}.navlist a:hover{background:#1b2c39;color:#fff}.navlist a.active{color:#eaf9fa;background:#1a3440;border-color:#366878}.navlist a.active span{color:var(--mint)}.navnotice{border-top:1px solid var(--line);margin-top:23px;padding:18px 11px;font-size:11px;line-height:1.65;color:#8ba5b2}
-.main{min-width:0;background:radial-gradient(ellipse at 54% 32%,#18323c 0%,#0c202b 43%,#07131d 100%);display:flex;flex-direction:column}.headline{padding:26px 30px 10px}.headline h1{font-size:clamp(25px,3vw,38px);letter-spacing:-.055em;line-height:1.14;margin:5px 0 8px}.headline p{color:#a8c0ca;max-width:780px;margin:0;font-size:13px}.tag{font-size:10px;font-weight:800;letter-spacing:.13em;color:var(--mint);text-transform:uppercase}
-.canvaswrap{margin:18px 25px 15px;border:1px solid #314956;background:radial-gradient(circle at center,#183341,#0d202b 63%,#0b1b26);border-radius:16px;min-height:375px;position:relative;overflow:hidden}.canvaswrap:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#ffffff04 1px,transparent 1px),linear-gradient(90deg,#ffffff04 1px,transparent 1px);background-size:36px 36px;pointer-events:none}.viz{display:block;width:100%;height:auto;aspect-ratio:960/540;position:relative;z-index:1;user-select:none}.footviz{color:#8eabb9;font-size:11px;position:relative;z-index:2;padding:0 16px 13px}.viz text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;fill:#e8f4f5}.viz .minor{fill:#92adb9}.viz .cyan{fill:#71d4ef}.viz .orange{fill:#ffc078}.viz .mint{fill:#7fdfbe}.viz .purple{fill:#c8a4f4}.viz .red{fill:#ff9995}.viz .base{font-size:17px;font-weight:800;text-anchor:middle;dominant-baseline:central}.viz .cap{font-size:13px;letter-spacing:.035em}.viz .small{font-size:11px}.viz .big{font-size:20px;font-weight:700}.viz .pair{stroke:#9fb6c4;stroke-width:2;stroke-dasharray:3 5;opacity:.6}.viz .backbone{stroke:#6cd2ee;stroke-width:7;stroke-linecap:round;fill:none}.viz .backbone2{stroke:#ffc078;stroke-width:7;stroke-linecap:round;fill:none}
-.controls{margin:0 25px 16px;border:1px solid var(--line);background:#122632;border-radius:13px;padding:15px 17px;display:flex;flex-direction:column;gap:12px}.controlrow{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.controlrow label{color:#a4bcc6;font-size:12px}.controls button,.rpanel button,.controls select{background:#203a49;border:1px solid #496777;color:#e5f4f5;padding:9px 12px;border-radius:8px;cursor:pointer;font-size:12px}.controls button:hover,.rpanel button:hover{background:#2d5262}.controls button.active{background:#1b514d;border-color:#5ba795;color:#d8fff1}.controls input[type=range]{flex:1;min-width:140px;accent-color:var(--mint)}.mono{font:700 13px ui-monospace,monospace;color:var(--orange);letter-spacing:.04em;overflow-wrap:anywhere}.textinp{background:#0b1925;border:1px solid #57717e;border-radius:8px;padding:10px;color:#f1f9f9;text-transform:uppercase;font:700 14px ui-monospace,monospace;width:min(100%,350px)}.pills{display:flex;flex-wrap:wrap;gap:7px}.pills span{padding:5px 8px;border:1px solid #395663;background:#142d3a;border-radius:6px;font:600 12px ui-monospace,monospace;color:#c6e0e9}
-.rpanel{background:#0b1822;border-left:1px solid var(--line);padding:26px 18px;overflow-y:auto}.rpanel h2{font-size:21px;letter-spacing:-.04em;line-height:1.2;margin:8px 0 12px}.rpanel p{font-size:12px;color:#adc2cc;margin:0 0 17px;line-height:1.7}.info{padding:13px 0;border-top:1px solid var(--line)}.info b{display:block;color:#e3f2f5;font-size:12px;margin-bottom:4px}.info span{color:#9fb7c3;font-size:12px;line-height:1.6}.stepslink{display:flex;gap:8px;justify-content:space-between;border-top:1px solid var(--line);padding-top:17px;margin-top:20px}.stepslink a{padding:8px 10px;background:#18313c;border-radius:7px;border:1px solid #34535e;font-size:11px}.stepslink a:hover{background:#254553}.quiz{margin:20px 0 8px;padding:14px;border:1px solid #3b5c67;border-radius:11px;background:#122936}.quiz strong{font-size:12px}.quiz .answer{display:block;text-align:left;width:100%;margin-top:8px}.quiz .feedback{min-height:21px;color:var(--mint);font-size:12px;margin-top:9px}.result{font-size:13px;color:#d6eaf0;background:#132e39;border:1px solid #416474;border-radius:9px;padding:13px 14px;min-height:45px;margin:0 25px 20px}.result strong{color:var(--mint)}.notebox{padding:10px 14px;margin:0 25px 18px;border-left:2px solid #77aeb9;color:#9db8c5;font-size:11px}
-@media(max-width:1150px){.shell{grid-template-columns:170px minmax(0,1fr) 252px}.nav{padding:18px 7px}.rpanel{padding:19px 13px}.headline{padding:20px 20px 6px}.canvaswrap,.controls{margin-left:17px;margin-right:17px}.result,.notebox{margin-left:17px;margin-right:17px}}
-@media(max-width:900px){.shell{grid-template-columns:1fr;grid-template-rows:auto auto auto auto}.top{grid-column:1;grid-row:1;min-height:64px}.nav{grid-column:1;grid-row:2;padding:9px 12px;border-right:0;border-bottom:1px solid var(--line);overflow:auto}.sidehead,.navnotice{display:none}.navlist{display:flex;min-width:max-content;gap:5px}.navlist a{padding:8px 10px}.main{grid-column:1;grid-row:3}.rpanel{grid-column:1;grid-row:4;border-left:0;border-top:1px solid var(--line);display:block}.viz{min-height:260px}.canvaswrap{min-height:0}.rpanel .factgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 16px}.topright span{display:none}}
-@media(max-width:540px){.top{padding:9px 12px}.brand b{font-size:13px}.topright{gap:5px}.topright a{font-size:11px;padding:6px}.headline{padding:19px 16px 0}.headline h1{font-size:27px}.canvaswrap{margin:12px 9px}.viz{min-height:220px}.controls{margin:0 9px 13px}.result,.notebox{margin:0 9px 12px}.rpanel .factgrid{display:block}.controlrow button{font-size:11px;padding:7px 9px}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-
-.introhero{padding:56px 30px 36px;max-width:1100px;margin:auto}.introhero h1{font-size:clamp(40px,6vw,77px);letter-spacing:-.07em;line-height:1.02;margin:11px 0 17px}.introhero p{max-width:670px;font-size:16px;color:#b6cad2;line-height:1.7}.flowdiagram{padding:20px 0;display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:17px 0}.flowdiagram span{border:1px solid #38636b;background:#193741;padding:11px 18px;border-radius:9px;color:#d3f9ee;font-weight:750}.flowdiagram small{color:#77a4b5;letter-spacing:.12em}.gridchap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.chapter{display:flex;align-items:flex-start;gap:16px;padding:22px;border:1px solid #324d5c;border-radius:13px;background:#122532;min-height:132px}.chapter:hover{background:#1a3441;border-color:#5b9ca1}.chapter .number{font:800 13px ui-monospace,monospace;color:var(--mint)}.chapter h2{margin:0 0 4px;font-size:20px;letter-spacing:-.03em}.chapter p{font-size:13px;color:#9fb8c3;margin:0}.chevron{margin-left:auto;color:var(--mint);font-size:20px}.landingfoot{margin-top:24px;border-top:1px solid var(--line);padding-top:19px;font-size:12px;color:#91aebc}@media(max-width:650px){.introhero{padding:32px 17px}.gridchap{grid-template-columns:1fr}.chapter{min-height:0;padding:18px}}
-</style><link rel="stylesheet" href="modern-objectivity.css">
-<link rel="stylesheet" href="lab-theme.css">
-<script defer src="lab-theme.js"></script>
-</head><body><header class="top"><a class="brand" href="index.html"><span class="mark">⌁</span><span><span class="eyebrow">Biologie / Schulwissen</span><b>DNA &amp; RNA · Lernlabor</b></span></a><div class="topright"><span>7 KAPITEL</span><a href="00_glossar.html">Glossar A–Z</a><a href="01_dna_rna.html">Lernen beginnen →</a></div></header><main class="introhero"><div class="eyebrow">Interaktive Molekularbiologie</div><h1>Vom Erbgut<br/>zum Protein.</h1><p>Sieben interaktive Lernstationen und ein durchsuchbares Glossar: Moleküle drehen, DNA kopieren, mRNA zusammensetzen, Codons übersetzen, Mutationen ausprobieren und Zellvorgänge verorten.</p><div class="flowdiagram"><span>DNA</span><small>TRANSKRIPTION →</small><span>mRNA</span><small>TRANSLATION →</small><span>Protein</span></div><div class="gridchap"><a class="chapter" href="00_glossar.html"><span class="number">00</span><div><h2>Glossar A–Z</h2><p>Fachbegriffe suchen und verstehen</p></div><span class="chevron">→</span></a><a class="chapter" href="01_dna_rna.html"><span class="number">01</span><div><h2>DNA &amp; RNA</h2><p>Aufbau und Chemie</p></div><span class="chevron">→</span></a><a class="chapter" href="02_replikation.html"><span class="number">02</span><div><h2>Replikation</h2><p>DNA verdoppeln</p></div><span class="chevron">→</span></a><a class="chapter" href="03_transkription.html"><span class="number">03</span><div><h2>Transkription</h2><p>Von DNA zu mRNA</p></div><span class="chevron">→</span></a><a class="chapter" href="04_translation.html"><span class="number">04</span><div><h2>Translation</h2><p>Vom Codon zum Protein</p></div><span class="chevron">→</span></a><a class="chapter" href="05_mutationen.html"><span class="number">05</span><div><h2>Mutationen</h2><p>Was Änderungen bewirken</p></div><span class="chevron">→</span></a><a class="chapter" href="06_zellkarte.html"><span class="number">06</span><div><h2>Zellkarte</h2><p>Wo passiert was?</p></div><span class="chevron">→</span></a><a class="chapter" href="07_rna_typen.html"><span class="number">07</span><div><h2>RNA-Typen</h2><p>Viele RNA-Funktionen</p></div><span class="chevron">→</span></a></div><div class="landingfoot">Alle Kapitel sind eigene HTML-Dateien und können direkt geöffnet werden. Nur die 3D-Ansicht in Kapitel 1 benötigt Internetzugang, um Three.js zu laden. Alle Modelle sind didaktisch vereinfacht.</div></main></body></html>
+    <div class="ao-card-grid">
+<article class="ao-card">
+  <div class="ao-card-meta"><span>KAPITEL 00</span><span class="ao-tag">NACHSCHLAGEN</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M45 13h125v78H45zM64 34h84M64 52h55M64 70h66"/><circle cx="155" cy="67" r="15"/><path d="m166 78 20 20"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">BEGRIFFE &amp; ZUSAMMENHÄNGE</p><h3>Glossar A–Z</h3><p>Suche nach Begriffen, Abkürzungen oder Themen. Filtere die Erklärungen und öffne das passende Kapitel.</p></div>
+  <div class="ao-card-foot"><a href="00_glossar.html" hreflang="de" aria-label="Glossar A–Z öffnen">Kapitel öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/00_glossar.html" aria-label="Quellcode: Glossar A–Z">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>KAPITEL 01</span><span class="ao-tag">3D-EXPLORER</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M68 8c0 22 62 22 62 44S68 74 68 96M130 8c0 22-62 22-62 44s62 22 62 44" stroke-width="3"/><path d="M69 12h60M80 30h38M70 46h58M70 58h58M80 76h38M69 92h60"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">AUFBAU &amp; CHEMIE</p><h3>DNA &amp; RNA</h3><p>Drehe schematische Molekülmodelle, untersuche Zucker und Basen und vergleiche DNA mit RNA.</p></div>
+  <div class="ao-card-foot"><a href="01_dna_rna.html" hreflang="de" aria-label="DNA &amp; RNA öffnen">Kapitel öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/01_dna_rna.html" aria-label="Quellcode: DNA &amp; RNA">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>KAPITEL 02</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M28 42h73l44-26h49M28 60h73l44 26h49M104 42l41 26h49M104 60l41-26h49"/><path d="M36 42v18m16-18v18m16-18v18m16-18v18m65-44v18m16-18v18m16-18v18m-32 34v18m16-18v18m16-18v18" opacity=".65"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">KOPIEREN &amp; BASENPAARUNG</p><h3>Replikation</h3><p>Bewege die Replikationsgabel Schritt für Schritt und beobachte im Modell, wie aus einem Doppelstrang zwei werden.</p></div>
+  <div class="ao-card-foot"><a href="02_replikation.html" hreflang="de" aria-label="Replikation öffnen">Kapitel öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/02_replikation.html" aria-label="Quellcode: Replikation">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>KAPITEL 03</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M25 29h170M25 45h170M38 29v16m20-16v16m20-16v16m20-16v16m20-16v16m20-16v16m20-16v16m20-16v16M110 52v22l-7-7m7 7 7-7M25 87h170M38 87V76m20 11V76m20 11V76m20 11V76m20 11V76m20 11V76m20 11V76m20 11V76"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">VON DNA ZU RNA</p><h3>Transkription</h3><p>Wähle die zur DNA-Vorlage passenden RNA-Basen aus. Verfolge, wie sich die dargestellte RNA-Sequenz aufbaut.</p></div>
+  <div class="ao-card-foot"><a href="03_transkription.html" hreflang="de" aria-label="Transkription öffnen">Kapitel öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/03_transkription.html" aria-label="Quellcode: Transkription">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>KAPITEL 04</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 75h172M38 75v13m18-13v13m18-13v13m18-13v13m18-13v13m18-13v13m18-13v13m18-13v13m18-13v13"/><ellipse cx="116" cy="65" rx="34" ry="18" fill="currentColor" fill-opacity=".1"/><path d="m111 48-12-11 17-15 20 7 18-13"/><circle cx="99" cy="37" r="5"/><circle cx="116" cy="22" r="5"/><circle cx="136" cy="29" r="5"/><circle cx="154" cy="16" r="5"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">VOM CODON ZUR KETTE</p><h3>Translation</h3><p>Ändere eine mRNA-Sequenz und gehe ihre Codons durch. Beobachte die Aminosäurekette und das Stopp-Signal im Modell.</p></div>
+  <div class="ao-card-foot"><a href="04_translation.html" hreflang="de" aria-label="Translation öffnen">Kapitel öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/04_translation.html" aria-label="Quellcode: Translation">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>KAPITEL 05</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M27 28h166M27 77h166M39 18v20m24-20v20m24-20v20m24-20v20m24-20v20m24-20v20m24-20v20M39 67v20m24-20v20m24-20v20m48-20v20m24-20v20m24-20v20"/><path d="M110 63v27" stroke-width="6"/><path d="M105 44h10m-5-5v10"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">SEQUENZ &amp; VERÄNDERUNG</p><h3>Mutationen</h3><p>Ersetze, ergänze oder entferne eine Base. Vergleiche die Folgen für die übersetzte Aminosäuresequenz.</p></div>
+  <div class="ao-card-foot"><a href="05_mutationen.html" hreflang="de" aria-label="Mutationen öffnen">Kapitel öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/05_mutationen.html" aria-label="Quellcode: Mutationen">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>KAPITEL 06</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="110" cy="52" rx="85" ry="42"/><ellipse cx="91" cy="49" rx="29" ry="22"/><path d="M80 39c22 0 0 20 22 20M136 35h30m-30 10h34m-34 10h28M152 79l19-10"/><circle cx="145" cy="70" r="4"/><circle cx="53" cy="64" r="4"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">ZELLULÄRER KONTEXT</p><h3>Zellkarte</h3><p>Erkunde Zellkern, Kernporen, Ribosomen und weitere Bestandteile einer tierischen Zelle. Verfolge den schematischen mRNA-Weg.</p></div>
+  <div class="ao-card-foot"><a href="06_zellkarte.html" hreflang="de" aria-label="Zellkarte öffnen">Kapitel öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/06_zellkarte.html" aria-label="Quellcode: Zellkarte">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>KAPITEL 07</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 74q10-22 20 0t20 0M98 88V64H84a12 12 0 1 1 0-24h14V28a12 12 0 1 1 24 0v12h14a12 12 0 1 1 0 24h-14v24M171 70c-18-37 35-59 32-23s-45 50-31 5 40 9 25 29"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">FORMEN &amp; AUFGABEN</p><h3>RNA-Typen</h3><p>Vergleiche mRNA, tRNA, rRNA und weitere RNA-Typen. Entdecke ihre Aufgaben und kläre mehrdeutige Abkürzungen.</p></div>
+  <div class="ao-card-foot"><a href="07_rna_typen.html" hreflang="de" aria-label="RNA-Typen öffnen">Kapitel öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/07_rna_typen.html" aria-label="Quellcode: RNA-Typen">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+    </div>
+  </div>
+</section>
+<section class="ao-section ao-journeys" id="grundlagen" data-theme="dark" aria-labelledby="context-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">02 / ZUSAMMENHÄNGE VERSTEHEN</p><h2 id="context-title">Struktur, Ablauf und Ort<span class="ao-period">.</span></h2></div><p>Die Lernmodelle zeigen ausgewählte Zusammenhänge. Molekülformen, Größen und Abläufe sind didaktisch vereinfacht.</p></div>
+    <div class="ao-plain-grid">
+      <div class="ao-plain"><span class="ao-eye">STRUKTUR</span><h3>Bausteine vergleichen</h3><p>Drehe DNA- und RNA-Modelle, untersuche Zucker und Basen und vergleiche verschiedene RNA-Typen. Das Glossar erklärt die Begriffe dazu.</p></div>
+      <div class="ao-plain"><span class="ao-eye">ABLAUF</span><h3>Schritt für Schritt verfolgen</h3><p>Steuere Replikation, Transkription und Translation. Verändere Sequenzen und untersuche die Folgen im jeweiligen Modell.</p></div>
+      <div class="ao-plain"><span class="ao-eye">ORT</span><h3>Vorgänge in der Zelle verorten</h3><p>Wähle Bestandteile einer schematischen tierischen Zelle aus und verfolge den dargestellten Weg einer mRNA.</p></div>
+    </div>
+    <p class="ao-scientific">Zum Vertiefen: <a href="https://www.genome.gov/genetics-glossary/Gene-Expression">NHGRI · Genexpression</a> · <a href="https://www.genome.gov/about-genomics/educational-resources/fact-sheets/ribonucleic-acid-fact-sheet">NHGRI · RNA</a>. Nur der 3D-Explorer benötigt zum Laden von Three.js eine Internetverbindung. Die Übersicht und die übrigen Kapitel funktionieren lokal.</p>
+  </div>
+</section>
+<section class="ao-section" aria-labelledby="more-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">03 / WEITERFORSCHEN</p><h2 id="more-title">Verbindungen zu anderen Laboren<span class="ao-period">.</span></h2></div><p>Folge einer neuen Frage. Die Labore lassen sich unabhängig voneinander erkunden.</p></div>
+    <div class="ao-related">
+      <a href="https://philippklinz.github.io/lab-abiogenesis/" hreflang="de"><span class="ao-eye">LAB 02 / ABIOGENESE</span><strong>Wie könnte Information entstanden sein?</strong><span>Erkunde präbiotische Chemie, Protocellen und mögliche frühe Informationssysteme.</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+      <a href="https://philipp-klinz.net/learning-labs/" hreflang="de"><span class="ao-eye">LEARNING LABS</span><strong>Was möchtest du als Nächstes verstehen?</strong><span>Entdecke weitere Labore und Wissensreisen im gemeinsamen Portal.</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+</main><footer class="ao-footer" data-theme="dark">
+  <div class="ao-wrap ao-footer-inner">
+    <p class="ao-footer-signature"><span>STATIC BY DESIGN · OPEN ACCESS · OPEN SOURCE</span><br><span>NO ACCOUNTS · NO TRACKING</span></p>
+    <nav class="ao-footer-links" aria-label="Weiterführende Links">
+      <a href="https://philipp-klinz.net/learning-labs/">Alle Learning Labs <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/philippklinz/lab-molecular-biology">Source <span aria-hidden="true">↗</span></a>
+      <a href="https://philipp-klinz.net/modern-objectivity-style/">Modern Objectivity <span aria-hidden="true">↗</span></a>
+      <a href="LICENSE">GPL v2.0</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
