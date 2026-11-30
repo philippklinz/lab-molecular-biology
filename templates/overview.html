@@ -1,0 +1,150 @@
+<!doctype html>
+<!-- Edited through templates/overview.html and locales/. Serve this HTML directly; no runtime build. -->
+<html lang="{{language}}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f7f7"><meta name="description" content="{{page.description}}"><title>{{page.title}}</title>{{alternateLinks}}
+<link rel="icon" href="assets/molecular-biology-favicon.svg" type="image/svg+xml">
+<script src="overview-theme.js"></script>
+<link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+<link rel="stylesheet" href="overview.css">
+<script defer src="overview.js"></script>
+</head>
+<body class="ao-overview"><a class="ao-skip" href="#main">{{nav.skip}}</a><header class="ao-header" data-theme="dark">
+  <div class="ao-wrap ao-header-inner">
+    <a class="ao-brand" href="{{editionUrl}}" aria-label="{{nav.home}}">
+      {{brandIcon}}
+      <strong class="ao-brand-name">DNA &amp; RNA</strong>
+    </a>
+    <div class="ao-header-tools">
+      <details class="ao-language-menu">
+        <summary class="mo-btn"><span class="mo-sr-only">{{nav.language}} · </span>{{languageName}}<span class="ao-chevron" aria-hidden="true"></span></summary>
+        <nav class="ao-language-options" aria-label="{{nav.language}}">{{languageLinks}}</nav>
+      </details>
+      <button type="button" class="mo-btn ao-theme-toggle" aria-label="{{nav.theme}}" title="{{nav.theme}}" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="ao-hero-band" data-theme="dark" aria-labelledby="lab03-title">
+  <div class="ao-wrap ao-hero">
+    <div class="ao-hero-copy">
+      <p class="ao-eye">{{hero.label}}</p>
+      <h1 id="lab03-title">{{hero.heading}}<br><em>{{hero.emphasis}}</em></h1>
+      <p class="ao-lead">{{hero.lead}}</p>
+      <p class="ao-hero-intro">{{hero.intro}}</p>
+      <div class="ao-actions"><a class="ao-action primary" href="#lernstationen">{{hero.labs}} <span aria-hidden="true">↓</span></a><a class="ao-action" href="01_dna_rna.html" hreflang="de">{{hero.firstLab}} <span aria-hidden="true">→</span></a></div>
+    </div>
+    <figure class="ao-hero-graphic">
+      <div class="ao-figure-label"><span>{{hero.figure}}</span><span aria-hidden="true">+</span></div>
+      <svg viewBox="0 0 510 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs><pattern id="molecular-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="currentColor" stroke-opacity=".09"/></pattern></defs>
+        <path d="M0 0H510V340H0Z" fill="url(#molecular-grid)"/>
+        <path d="M20 34V20h14M476 20h14v14M20 306v14h14M476 320h14v-14" stroke="currentColor" opacity=".5"/>
+        <g fill="#dceff0" font-size="19"><text x="38" y="78">DNA</text><text x="38" y="178">mRNA</text><text x="38" y="280">{{hero.artProtein}}</text></g>
+        <g stroke-width="4">
+          <path d="M178 59c24 0 24 28 48 28s24-28 48-28 24 28 48 28 24-28 48-28 24 28 48 28 24-28 48-28" stroke="#43d1c7"/>
+          <path d="M178 87c24 0 24-28 48-28s24 28 48 28 24-28 48-28 24 28 48 28 24-28 48-28 24 28 48 28" stroke="#dceff0"/>
+        </g>
+        <path d="M178 61v24M190 65v16M214 65v16M226 61v24M238 65v16M262 65v16M274 61v24M286 65v16M310 65v16M322 61v24M334 65v16M358 65v16M370 61v24M382 65v16M406 65v16M418 61v24M430 65v16M454 65v16M466 61v24" stroke="#92b9be" stroke-width="1.5"/>
+        <g stroke="#92b9be" stroke-width="1.5"><path d="M298 104v32m-6-6 6 6 6-6M298 204v30m-6-6 6 6 6-6"/></g>
+        <g fill="#b5d4d7" font-size="11"><text x="317" y="124">{{hero.artTranscription}}</text><text x="317" y="223">{{hero.artTranslation}}</text></g>
+        <path d="M178 171q18-20 36 0t36 0 36 0 36 0 36 0 36 0 36 0 36 0" stroke="#43d1c7" stroke-width="4"/>
+        <path d="M190 161v-10M214 171v-15M238 181v-12M262 161v-10M286 171v-15M310 181v-12M334 161v-10M358 171v-15M382 181v-12M406 161v-10M430 171v-15M454 181v-12" stroke="#dceff0" stroke-width="3"/>
+        <path d="M181 278 216 258 251 280 286 260 321 283 356 263 391 281 426 259 461 277" stroke="#92b9be" stroke-width="2"/>
+        <g fill="#16363e" stroke="#7de8dd" stroke-width="2.5"><circle cx="181" cy="278" r="9"/><circle cx="216" cy="258" r="9"/><circle cx="251" cy="280" r="9"/><circle cx="286" cy="260" r="9"/><circle cx="321" cy="283" r="9"/><circle cx="356" cy="263" r="9"/><circle cx="391" cy="281" r="9"/><circle cx="426" cy="259" r="9"/><circle cx="461" cy="277" r="9"/></g>
+      </svg>
+      <figcaption>{{hero.caption}}<br>{{hero.captionDetail}}</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="ao-section alt" id="lernstationen" aria-labelledby="labs-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">{{catalog.label}}</p><h2 id="labs-title">{{catalog.title}}<span class="ao-period">.</span></h2></div><p>{{catalog.intro}}</p></div>
+    <div class="ao-catalog-bar"><span>{{catalog.count}}</span><a href="#grundlagen">{{catalog.context}} <span aria-hidden="true">↓</span></a></div>
+    {{languageNotice}}
+    <div class="ao-card-grid">
+<article class="ao-card">
+  <div class="ao-card-meta"><span>{{card.chapter}} 00</span><span class="ao-tag">{{glossary.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M45 13h125v78H45zM64 34h84M64 52h55M64 70h66"/><circle cx="155" cy="67" r="15"/><path d="m166 78 20 20"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{glossary.category}}</p><h3>{{glossary.title}}</h3><p>{{glossary.description}}</p></div>
+  <div class="ao-card-foot"><a href="00_glossar.html" hreflang="de" aria-label="{{glossary.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/00_glossar.html" aria-label="{{glossary.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>{{card.chapter}} 01</span><span class="ao-tag">{{structure.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M68 8c0 22 62 22 62 44S68 74 68 96M130 8c0 22-62 22-62 44s62 22 62 44" stroke-width="3"/><path d="M69 12h60M80 30h38M70 46h58M70 58h58M80 76h38M69 92h60"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{structure.category}}</p><h3>{{structure.title}}</h3><p>{{structure.description}}</p></div>
+  <div class="ao-card-foot"><a href="01_dna_rna.html" hreflang="de" aria-label="{{structure.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/01_dna_rna.html" aria-label="{{structure.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>{{card.chapter}} 02</span><span class="ao-tag">{{replication.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M28 42h73l44-26h49M28 60h73l44 26h49M104 42l41 26h49M104 60l41-26h49"/><path d="M36 42v18m16-18v18m16-18v18m16-18v18m65-44v18m16-18v18m16-18v18m-32 34v18m16-18v18m16-18v18" opacity=".65"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{replication.category}}</p><h3>{{replication.title}}</h3><p>{{replication.description}}</p></div>
+  <div class="ao-card-foot"><a href="02_replikation.html" hreflang="de" aria-label="{{replication.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/02_replikation.html" aria-label="{{replication.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>{{card.chapter}} 03</span><span class="ao-tag">{{transcription.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M25 29h170M25 45h170M38 29v16m20-16v16m20-16v16m20-16v16m20-16v16m20-16v16m20-16v16m20-16v16M110 52v22l-7-7m7 7 7-7M25 87h170M38 87V76m20 11V76m20 11V76m20 11V76m20 11V76m20 11V76m20 11V76m20 11V76"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{transcription.category}}</p><h3>{{transcription.title}}</h3><p>{{transcription.description}}</p></div>
+  <div class="ao-card-foot"><a href="03_transkription.html" hreflang="de" aria-label="{{transcription.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/03_transkription.html" aria-label="{{transcription.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>{{card.chapter}} 04</span><span class="ao-tag">{{translation.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 75h172M38 75v13m18-13v13m18-13v13m18-13v13m18-13v13m18-13v13m18-13v13m18-13v13m18-13v13"/><ellipse cx="116" cy="65" rx="34" ry="18" fill="currentColor" fill-opacity=".1"/><path d="m111 48-12-11 17-15 20 7 18-13"/><circle cx="99" cy="37" r="5"/><circle cx="116" cy="22" r="5"/><circle cx="136" cy="29" r="5"/><circle cx="154" cy="16" r="5"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{translation.category}}</p><h3>{{translation.title}}</h3><p>{{translation.description}}</p></div>
+  <div class="ao-card-foot"><a href="04_translation.html" hreflang="de" aria-label="{{translation.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/04_translation.html" aria-label="{{translation.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>{{card.chapter}} 05</span><span class="ao-tag">{{mutations.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M27 28h166M27 77h166M39 18v20m24-20v20m24-20v20m24-20v20m24-20v20m24-20v20m24-20v20M39 67v20m24-20v20m24-20v20m48-20v20m24-20v20m24-20v20"/><path d="M110 63v27" stroke-width="6"/><path d="M105 44h10m-5-5v10"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{mutations.category}}</p><h3>{{mutations.title}}</h3><p>{{mutations.description}}</p></div>
+  <div class="ao-card-foot"><a href="05_mutationen.html" hreflang="de" aria-label="{{mutations.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/05_mutationen.html" aria-label="{{mutations.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>{{card.chapter}} 06</span><span class="ao-tag">{{cell.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="110" cy="52" rx="85" ry="42"/><ellipse cx="91" cy="49" rx="29" ry="22"/><path d="M80 39c22 0 0 20 22 20M136 35h30m-30 10h34m-34 10h28M152 79l19-10"/><circle cx="145" cy="70" r="4"/><circle cx="53" cy="64" r="4"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{cell.category}}</p><h3>{{cell.title}}</h3><p>{{cell.description}}</p></div>
+  <div class="ao-card-foot"><a href="06_zellkarte.html" hreflang="de" aria-label="{{cell.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/06_zellkarte.html" aria-label="{{cell.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>{{card.chapter}} 07</span><span class="ao-tag">{{rnaTypes.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 220 104" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 74q10-22 20 0t20 0M98 88V64H84a12 12 0 1 1 0-24h14V28a12 12 0 1 1 24 0v12h14a12 12 0 1 1 0 24h-14v24M171 70c-18-37 35-59 32-23s-45 50-31 5 40 9 25 29"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{rnaTypes.category}}</p><h3>{{rnaTypes.title}}</h3><p>{{rnaTypes.description}}</p></div>
+  <div class="ao-card-foot"><a href="07_rna_typen.html" hreflang="de" aria-label="{{rnaTypes.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-molecular-biology/blob/main/07_rna_typen.html" aria-label="{{rnaTypes.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+    </div>
+  </div>
+</section>
+<section class="ao-section ao-journeys" id="grundlagen" data-theme="dark" aria-labelledby="context-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">{{context.label}}</p><h2 id="context-title">{{context.title}}<span class="ao-period">.</span></h2></div><p>{{context.intro}}</p></div>
+    <div class="ao-plain-grid">
+      <div class="ao-plain"><span class="ao-eye">{{context.structureLabel}}</span><h3>{{context.structureTitle}}</h3><p>{{context.structureText}}</p></div>
+      <div class="ao-plain"><span class="ao-eye">{{context.processLabel}}</span><h3>{{context.processTitle}}</h3><p>{{context.processText}}</p></div>
+      <div class="ao-plain"><span class="ao-eye">{{context.contextLabel}}</span><h3>{{context.contextTitle}}</h3><p>{{context.contextText}}</p></div>
+    </div>
+    <p class="ao-scientific">{{context.sourceLabel}} <a href="https://www.genome.gov/genetics-glossary/Gene-Expression">{{context.expressionSource}}</a> · <a href="https://www.genome.gov/about-genomics/educational-resources/fact-sheets/ribonucleic-acid-fact-sheet">{{context.rnaSource}}</a>. {{context.sourceDetail}}</p>
+  </div>
+</section>
+<section class="ao-section" aria-labelledby="more-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">{{more.label}}</p><h2 id="more-title">{{more.title}}<span class="ao-period">.</span></h2></div><p>{{more.intro}}</p></div>
+    <div class="ao-related">
+      <a href="{{more.abioUrl}}" hreflang="{{language}}"><span class="ao-eye">{{more.abioLabel}}</span><strong>{{more.abioTitle}}</strong><span>{{more.abioText}}</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+      <a href="{{portalUrl}}" hreflang="{{language}}"><span class="ao-eye">{{more.portalLabel}}</span><strong>{{more.portalTitle}}</strong><span>{{more.portalText}}</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+</main><footer class="ao-footer" data-theme="dark">
+  <div class="ao-wrap ao-footer-inner">
+    <p class="ao-footer-signature"><span>STATIC BY DESIGN · OPEN ACCESS · OPEN SOURCE</span><br><span>NO ACCOUNTS · NO TRACKING</span></p>
+    <nav class="ao-footer-links" aria-label="{{footer.label}}">
+      <a href="{{portalUrl}}">{{footer.portal}} <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/philippklinz/lab-molecular-biology">Source <span aria-hidden="true">↗</span></a>
+      <a href="https://philipp-klinz.net/modern-objectivity-style/">Modern Objectivity <span aria-hidden="true">↗</span></a>
+      <a href="LICENSE">GPL v2.0</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
